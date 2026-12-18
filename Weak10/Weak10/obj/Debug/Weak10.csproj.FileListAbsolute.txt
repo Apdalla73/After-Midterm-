@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\bin\Debug\Weak10.exe.config
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\bin\Debug\Weak10.exe
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\bin\Debug\Weak10.pdb
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.Form1.resources
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.Properties.Resources.resources
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.exe
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.pdb
+C:\Users\Administrator\Desktop\C#\Weak10\Weak10\Weak10\obj\Debug\Weak10.exe.config
